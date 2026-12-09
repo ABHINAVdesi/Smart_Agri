@@ -1,0 +1,13 @@
+.git
+.venv
+**/.venv
+**/node_modules
+**/dist
+**/__pycache__
+**/*.py[cod]
+backend/.env
+backend/storage
+backend/*.db
+backend/*.sqlite3
+.env*
+!.env.docker.example

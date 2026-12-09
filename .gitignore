@@ -1,0 +1,15 @@
+.venv/
+.runtime/
+**/.venv/
+**/node_modules/
+**/dist/
+**/__pycache__/
+*.py[cod]
+backend/.env
+backend/agriculture.db
+backend/*.sqlite3
+.env
+backend/storage/
+backend/*.db-shm
+backend/*.db-wal
+ml/model.keras

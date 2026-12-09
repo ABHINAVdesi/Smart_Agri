@@ -1,0 +1,70 @@
+{
+  "Tomato___Bacterial_spot": {
+    "summary": "Possible bacterial spot. Small dark lesions can spread in warm, wet conditions.",
+    "actions": ["Avoid working among wet plants and reduce overhead watering.", "Remove badly affected leaves and dispose of them away from the crop.", "Ask a local agriculture extension officer about locally approved controls."]
+  },
+  "Tomato___Early_blight": {
+    "summary": "Possible early blight. Older leaves may develop brown spots with ring-like patterns.",
+    "actions": ["Remove badly affected lower leaves and keep them out of the compost pile.", "Water at soil level and leave space for airflow around plants.", "Rotate tomato crops and ask a local adviser about approved treatment options."]
+  },
+  "Tomato___Late_blight": {
+    "summary": "Possible late blight. This can spread quickly in cool, humid weather.",
+    "actions": ["Check nearby plants promptly and avoid handling wet foliage.", "Remove affected plant material and keep it away from healthy crops.", "Contact a local crop adviser quickly before choosing any treatment."]
+  },
+  "Tomato___Leaf_Mold": {
+    "summary": "Possible leaf mold, often encouraged by persistently humid conditions.",
+    "actions": ["Improve ventilation and avoid crowding plants.", "Water near the soil rather than over leaves.", "Check the undersides of nearby leaves for spreading symptoms."]
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "summary": "Possible Septoria leaf spot. Small dark spots often begin on lower leaves.",
+    "actions": ["Remove affected lower leaves and clear crop debris.", "Use mulch to reduce soil splash and water at the base of plants.", "Rotate crops and seek local advice if symptoms continue to spread."]
+  },
+  "Tomato___Spider_mites": {
+    "summary": "Possible spider-mite damage. Fine stippling or webbing may appear in hot, dry conditions.",
+    "actions": ["Inspect leaf undersides with a hand lens for mites or fine webbing.", "Reduce dust and water stress where practical.", "Ask a local adviser to confirm the pest before applying a control."]
+  },
+  "Tomato___Target_Spot": {
+    "summary": "Possible target spot. Leaf lesions may have concentric rings and enlarge in humid weather.",
+    "actions": ["Remove heavily affected leaves and avoid splash irrigation.", "Increase spacing and airflow where possible.", "Use crop rotation and local extension guidance for treatment decisions."]
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "summary": "Possible tomato yellow leaf curl virus. Leaf yellowing or curling can have several causes.",
+    "actions": ["Check plants for whiteflies and inspect nearby plants for similar symptoms.", "Remove severely affected plants if local guidance recommends it.", "Confirm with an extension officer before removing plants or choosing controls."]
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "summary": "Possible tomato mosaic virus. Mottling can resemble nutrient or herbicide injury.",
+    "actions": ["Wash hands and clean tools between plants.", "Avoid handling plants when foliage is wet.", "Seek local confirmation and follow sanitation guidance for affected plants."]
+  },
+  "Tomato___Healthy": {
+    "summary": "The demo or model did not find a strong match for the listed tomato conditions.",
+    "actions": ["Continue checking new growth and leaf undersides regularly.", "Keep watering consistent and avoid waterlogging.", "Retake a clear photo if symptoms become more visible."]
+  },
+  "Potato___Early_blight": {
+    "summary": "Possible potato early blight. Dark, ringed spots commonly begin on older leaves.",
+    "actions": ["Remove badly affected leaves and keep the field free of volunteer potatoes.", "Avoid overhead watering and reduce leaf wetness where possible.", "Rotate away from potatoes and tomatoes, and consult local crop guidance."]
+  },
+  "Potato___Late_blight": {
+    "summary": "Possible potato late blight. It can spread rapidly in cool, wet conditions.",
+    "actions": ["Inspect neighboring plants and contact a local adviser promptly.", "Avoid moving through wet crops and remove affected material as locally advised.", "Use only locally registered treatments and follow label directions."]
+  },
+  "Potato___Healthy": {
+    "summary": "The demo or model did not find a strong match for the listed potato conditions.",
+    "actions": ["Keep scouting the crop, especially after wet weather.", "Maintain good drainage and avoid injuring plants during field work.", "Retake a clear photo if symptoms appear or change."]
+  },
+  "Maize___Cercospora_leaf_spot_Gray_leaf_spot": {
+    "summary": "Possible gray leaf spot. Long, rectangular lesions may develop between leaf veins.",
+    "actions": ["Check multiple plants and note how symptoms are spreading through the field.", "Manage crop residue and rotate crops where practical.", "Ask a local adviser about resistant varieties and locally approved controls."]
+  },
+  "Maize___Common_rust": {
+    "summary": "Possible common rust. Raised reddish-brown pustules may appear on both leaf surfaces.",
+    "actions": ["Inspect both sides of leaves on several plants to confirm the pattern.", "Record the affected area and monitor whether new leaves develop pustules.", "Consult local extension guidance before using a fungicide."]
+  },
+  "Maize___Northern_Leaf_Blight": {
+    "summary": "Possible northern leaf blight. Long, gray-green lesions can merge on leaves.",
+    "actions": ["Scout nearby plants and note whether lesions are expanding.", "Rotate crops and manage infected residue where practical.", "Ask a local adviser about resistant hybrids and treatment timing."]
+  },
+  "Maize___Healthy": {
+    "summary": "The demo or model did not find a strong match for the listed maize conditions.",
+    "actions": ["Continue scouting lower and upper leaves through the season.", "Maintain balanced soil fertility and avoid prolonged plant stress.", "Retake a clear photo if symptoms appear or change."]
+  }
+}
